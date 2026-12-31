@@ -4,70 +4,125 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sunspoke: AI chat for iPhone, iPad and Mac</title>
-<meta name="description" content="Sunspoke is an AI chat application for iPhone, iPad and Mac that connects directly to the services you choose.">
+<meta name="description" content="A free AI chat application for iPhone, iPad and Mac that connects directly to the services you choose.">
+<link rel="canonical" href="https://sunspoke.dev/">
+<meta name="theme-color" content="#faf8f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0b0c" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Sunspoke: AI chat for iPhone, iPad and Mac">
+<meta property="og:description" content="A free AI chat application for iPhone, iPad and Mac that connects directly to the services you choose.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sunspoke.dev/">
+<meta property="og:image" content="https://sunspoke.dev/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sunspoke on a Mac and an iPhone">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="images/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap">
-<a class="brand" href="./"><img src="images/icon.png" alt="" width="36" height="36">Sunspoke</a>
-<nav aria-label="Main"><a href="./#features">Features</a><a href="./#privacy">Privacy</a><a href="privacy/">Privacy Policy</a><a href="./#contact">Contact</a></nav>
+<a class="brand" href="./"><img src="images/icon.png" alt="" width="34" height="34">Sunspoke</a>
+<nav aria-label="Main"><a href="./#features">Features</a><a href="./#privacy">Privacy</a><a href="./#requirements">Requirements</a><a href="./#contact">Contact</a></nav>
 </div></header>
-<main class="wrap">
-<div class="hero">
+<main id="main">
+<div class="hero"><div class="wrap">
+<div class="words">
 <h1>One application for the AI services you choose</h1>
-<p class="lead">Sunspoke is an AI chat application for iPhone, iPad and Mac. It connects directly to your chosen service with your own API key, and has no advertising, analytics or Sunspoke account.</p>
-<p class="status">Sunspoke is currently in private testing through TestFlight. It is not yet available on the App Store.</p>
+<p class="lead">Sunspoke is an AI chat application for iPhone, iPad and Mac. It connects directly to your chosen services with your own API keys.</p>
+<p class="status"><strong>Free of charge.</strong> Currently in private testing through TestFlight, and not yet available on the App Store.</p>
 </div>
-<figure class="mac"><picture><source srcset="images/mac-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/mac-light.webp" alt="Sunspoke on a Mac, with a list of chats on the left and a chat about a walking weekend on the right" width="2000" height="1400"></picture><figcaption>Sunspoke on Mac. All screenshots on this page show example content.</figcaption></figure>
-<section id="features">
-<h2>Features</h2>
-<dl class="features">
-<div><dt>Choice of service and model</dt><dd>Connect OpenRouter, OpenUncensored, OpenAI or any compatible server, and select from the models that each one offers.</dd></div>
-<div><dt>Images and video</dt><dd>Create images and short videos with services that support them, and use a finished image as the starting point for a video.</dd></div>
+<div class="stage">
+<div class="rays"></div><div class="sun"></div>
+<div class="mac"><picture><source srcset="images/mac-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/mac-light.webp" alt="Sunspoke on a Mac, with a list of chats on the left and a chat about a walking weekend on the right" width="2000" height="1400"></picture></div>
+<div class="phone"><picture><source srcset="images/list-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/list-light.webp" alt="The list of chats on an iPhone, with a New Chat button below it" width="660" height="1435"></picture></div>
+</div>
+</div></div>
+
+<section id="features" class="band"><div class="wrap split">
+<div class="copy">
+<h2>Every service and model in one place</h2>
+<p>Connect OpenRouter, OpenUncensored, OpenAI or any compatible server, including one on your own network.</p>
+<ul class="points"><li>Compare models by price and context length</li><li>Keep favourites, and return to recent models</li><li>Change the model at any point in a chat</li></ul>
+</div>
+<div class="pair">
+<div class="phone"><picture><source srcset="images/settings-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/settings-light.webp" alt="The Settings screen on an iPhone, listing the available services" width="660" height="1435" loading=lazy></picture></div>
+<div class="phone"><picture><source srcset="images/models-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/models-light.webp" alt="The list of models on an iPhone, with the price and context length of each" width="660" height="1435" loading=lazy></picture></div>
+</div>
+</div></section>
+
+<section><div class="wrap split flip">
+<div class="copy">
+<h2>A clear record of what you spend</h2>
+<p>AI services charge for each reply. Sunspoke shows the cost beside the reply, and keeps the totals.</p>
+<ul class="points"><li>Spending by service, model and period</li><li>Tokens sent and received</li><li>Remaining balance, where the service reports it</li></ul>
+</div>
+<div class="pair">
+<div class="phone"><picture><source srcset="images/chat-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/chat-light.webp" alt="A chat on an iPhone, showing a formatted answer with its cost below" width="660" height="1435" loading=lazy></picture></div>
+<div class="phone"><picture><source srcset="images/usage-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/usage-light.webp" alt="The Usage screen on an iPhone, listing spending by service and by model" width="660" height="1435" loading=lazy></picture></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap wide">
+<div class="copy">
+<h2>Images and video, beside your chats</h2>
+<p>Describe an image, refine it with a further message, and use the result as the first frame of a short video. Where the service publishes a price, it is shown before you send.</p>
+</div>
+<div class="pad"><picture><source srcset="images/ipad-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/ipad-light.webp" alt="Sunspoke on an iPad, showing two images of a sailing boat created from written descriptions" width="1900" height="1320" loading=lazy></picture></div>
+</div></section>
+
+<section><div class="wrap split">
+<div class="copy">
+<h2>Replies on your terms</h2>
+<p>Set how each model responds, and Sunspoke applies those settings in every chat that uses it.</p>
+<ul class="points"><li>Reasoning effort, reply length and temperature for each model</li><li>Separate instructions for an individual chat</li><li>Saved prompts, ready to use again</li></ul>
+</div>
+<div class="pair">
+<div class="phone"><picture><source srcset="images/controls-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/controls-light.webp" alt="The Chat Settings screen on an iPhone, with instructions, reasoning effort, reply length and temperature" width="660" height="1435" loading=lazy></picture></div>
+<div class="phone"><picture><source srcset="images/prompts-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/prompts-light.webp" alt="The Saved Prompts screen on an iPhone, listing four prompts" width="660" height="1435" loading=lazy></picture></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Also included</h2>
+<dl class="more">
 <div><dt>Attachments</dt><dd>Attach photographs, PDF documents and text files to a message.</dd></div>
-<div><dt>Cost reporting</dt><dd>Review the tokens used and the amount spent, by service, model and chat, together with the remaining balance where the service reports it.</dd></div>
-<div><dt>Control of each chat</dt><dd>Edit and resend messages, change the model at any point, and set separate instructions for an individual chat.</dd></div>
-<div><dt>Optional iCloud sync</dt><dd>Keep chats, services and settings consistent across iPhone, iPad and Mac. Sync is off until it is enabled.</dd></div>
+<div><dt>Edit and resend</dt><dd>Correct an earlier message and request a new reply from that point.</dd></div>
+<div><dt>iCloud sync</dt><dd>Keep chats, services and settings the same on every device. Sync is off until it is enabled.</dd></div>
+<div><dt>Automatic titles</dt><dd>Each chat is given a short title, written on the device where Apple Intelligence is available.</dd></div>
+<div><dt>Search and sharing</dt><dd>Find any chat by its title or its contents, and share a chat as text.</dd></div>
+<div><dt>Appearance</dt><dd>Follows the light or dark setting of the device, with adjustable text size in chats.</dd></div>
 </dl>
-</section>
-<section id="screenshots">
-<h2>Sunspoke on iPhone</h2>
-<div class="phones">
-<figure><picture><source srcset="images/list-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/list-light.webp" alt="The list of chats on an iPhone, with a New Chat button below it" width="720" height="1565" loading=lazy></picture><figcaption>Chats</figcaption></figure>
-<figure><picture><source srcset="images/chat-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/chat-light.webp" alt="A chat on an iPhone, showing a formatted answer and its cost" width="720" height="1565" loading=lazy></picture><figcaption>A chat, with the cost of each reply</figcaption></figure>
-<figure><picture><source srcset="images/usage-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/usage-light.webp" alt="The Usage screen on an iPhone, listing spending by service and model" width="720" height="1565" loading=lazy></picture><figcaption>Usage and spending</figcaption></figure>
-<figure><picture><source srcset="images/settings-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/settings-light.webp" alt="The Settings screen on an iPhone, listing the available services and iCloud sync" width="720" height="1565" loading=lazy></picture><figcaption>Services and settings</figcaption></figure>
+</div></section>
+
+<section id="privacy"><div class="wrap">
+<div class="copy text">
+<h2>Your messages go only to the service you choose</h2>
+<p>The developer of Sunspoke operates no server for the application, and does not receive your chats, files or API keys. There is no advertising, no analytics and no Sunspoke account.</p>
 </div>
-</section>
-<section id="privacy">
-<div class="text">
-<h2>Privacy</h2>
-<p>The developer of Sunspoke operates no server for the application and does not receive your chats, files or API keys. API keys are held in the Apple Keychain, and each key is sent only to the service to which it belongs.</p>
-<p>To produce a reply, the service that you select must receive your message and any files attached to it. That service handles them under its own terms and privacy policy.</p>
-<p>The <a href="privacy/">Privacy Policy</a> sets out these arrangements in full.</p>
+<div class="route">
+<div class="stop"><h3>Your iPhone, iPad or Mac</h3><ul><li>Holds your chats, files and settings</li><li>Holds your API keys in the Apple Keychain</li></ul></div>
+<div class="link">Sent directly</div>
+<div class="stop"><h3>The service you choose</h3><ul><li>Receives the chat, with any instructions and attached files</li><li>Receives its own API key, and no other</li></ul></div>
 </div>
-</section>
-<section id="requirements">
-<div class="text">
-<h2>Requirements</h2>
-<ul>
-<li>iPhone with iOS 18 or later, iPad with iPadOS 18 or later, or Mac with macOS 15 or later.</li>
-<li>An API key from a supported service, or access to a compatible server. Services charge for their use separately.</li>
-</ul>
+<div class="notes">
+<p>Each service handles what it receives under its own terms and privacy policy. Sunspoke asks for your agreement before a service first receives a message.</p>
+<p>If you enable iCloud sync, your data is encrypted in your own iCloud account. The <a href="privacy/">Privacy Policy</a> sets out these arrangements in full.</p>
 </div>
-</section>
-<section id="contact">
-<div class="text">
-<h2>Contact</h2>
-<p>Questions, feedback and requests for support may be sent to <a href="mailto:feedback@sillymoo.dev">feedback@sillymoo.dev</a>. Please do not include API keys in any correspondence.</p>
-</div>
-</section>
+</div></section>
+
+<section class="band"><div class="wrap facts">
+<div><h2>Price</h2><p>Sunspoke is currently free of charge, with no subscription and no in-app purchases. AI services charge separately for their own use.</p></div>
+<div id="requirements"><h2>Requirements</h2><ul><li>iPhone with iOS 18 or later</li><li>iPad with iPadOS 18 or later</li><li>Mac with macOS 15 or later</li><li>An API key from a supported service, or access to a compatible server</li></ul></div>
+<div id="contact"><h2>Contact</h2><p>Questions, feedback and requests for support may be sent to <a href="mailto:feedback@sillymoo.dev">feedback@sillymoo.dev</a>. Please do not include API keys in any correspondence.</p></div>
+</div></section>
 </main>
 <footer><div class="wrap">
-<p>&copy; 2026 James Beesley. <a href="privacy/">Privacy Policy</a>. <a href="mailto:feedback@sillymoo.dev">feedback@sillymoo.dev</a></p>
-<p class="text">Sunspoke is an independent application. It is not affiliated with, sponsored by or endorsed by OpenAI, OpenRouter or OpenUncensored. Apple, iCloud, iPad, iPhone, Mac and TestFlight are trade marks of Apple Inc. All other names belong to their respective owners.</p>
+<nav aria-label="Footer"><a href="privacy/">Privacy Policy</a><a href="mailto:feedback@sillymoo.dev">feedback@sillymoo.dev</a></nav>
+<p>&copy; 2026 James Beesley</p>
+<p class="text">All screenshots on this page show example content. Sunspoke is an independent application. It is not affiliated with, sponsored by or endorsed by OpenAI, OpenRouter or OpenUncensored. Apple, Apple Intelligence, iCloud, iPad, iPhone, Mac and TestFlight are trade marks of Apple Inc. All other names belong to their respective owners.</p>
 </div></footer>
 </body>
 </html>
