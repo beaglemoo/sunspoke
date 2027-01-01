@@ -57,7 +57,11 @@
 <li><span>4.6</span><div>Connections to OpenRouter, OpenUncensored, OpenAI, Azure OpenAI and Amazon Bedrock are encrypted in transit. If the User adds a server whose address does not begin with “https”, information sent to that server is not encrypted in transit.</div></li>
 <li><span>4.7</span><div>When the User compares models, the App sends the information described in paragraph 4.1 to the Service of each model that the User has selected.</div></li>
 <li><span>4.8</span><div>Azure OpenAI and Amazon Bedrock are used through an account that the User, or an organisation to which the User belongs, holds with Microsoft or Amazon. An organisation that administers such an account may be able to see or keep the information that is sent to it.</div></li>
-<li><span>4.9</span><div>Web search is off until the User enables it on a device, and is available only with models on OpenRouter. When it is enabled, the model may write search queries that are based on the contents of the chat. OpenRouter passes those queries to the provider of the model or to a search company, such as Exa, which handles them under its own terms and privacy policy. Search queries are not sent to the Developer.</div></li>
+<li><span>4.9</span><div>Web search is off until the User enables it on a device. When it is enabled, the model may write search queries that are based on the contents of the chat. Search queries are not sent to the Developer.</div></li>
+<li><span>4.10</span><div>Where the model is on OpenRouter, OpenRouter passes those queries to the provider of the model or to a search company, such as Exa, which handles them under its own terms and privacy policy.</div></li>
+<li><span>4.11</span><div>Where the model is on any other Service, the App sends those queries from the User’s device to a search provider. Unless the User selects another, this is DuckDuckGo and, if DuckDuckGo does not return results, Wikipedia. The User may instead select OpenUncensored, Brave Search or Tavily, using the User’s own account, or a search server of the User’s own. OpenUncensored passes the queries to a search company.</div></li>
+<li><span>4.12</span><div>The App may also open web pages that appear in the results or that the User has mentioned in the chat, and passes the results and the text of those pages to the Service that runs the model. The App asks for the User’s permission before it first uses each search provider on a device.</div></li>
+<li><span>4.13</span><div>The search provider and the websites that the App opens receive the User’s IP address, and handle information under their own terms and privacy policies. An API key for a search provider is sent only to that provider. A key for Brave Search or Tavily is stored in the Keychain of the device and is not included in iCloud sync. The App does not accept cookies from search providers or from those websites.</div></li>
 </ol>
 </section>
 <section id="section-5">
@@ -81,12 +85,13 @@
 <h2>7. Correspondence</h2>
 <ol class="clauses">
 <li><span>7.1</span><div>If the User writes to the Developer, the Developer receives the User’s email address and the contents of the message.</div></li>
+<li><span>7.2</span><div>The App allows the User to report a reply, image or video to the Developer. The App prepares an email, which is sent only if the User sends it, and which the User may change first. The email states the reason for the report, the model, the Service if it is known, the date of the reply and the version of the App, together with any details that the User adds. It includes the text of the reply only if the User chooses to include it, and never includes the image or video. A server added by the User is not named.</div></li>
 </ol>
 </section>
 <section id="section-8">
 <h2>8. Purposes and lawful basis</h2>
 <ol class="clauses">
-<li><span>8.1</span><div>The Developer uses the information described in sections 6 and 7 only to administer testing, to reply to correspondence, and to maintain and improve the App.</div></li>
+<li><span>8.1</span><div>The Developer uses the information described in sections 6 and 7 only to administer testing, to deal with correspondence and reports, and to maintain and improve the App.</div></li>
 <li><span>8.2</span><div>The lawful basis for that use is the Developer’s legitimate interest in operating, supporting and improving the App.</div></li>
 <li><span>8.3</span><div>The Developer does not sell personal information, use it for advertising, or use it for automated decision-making or profiling.</div></li>
 </ol>
