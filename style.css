@@ -63,6 +63,14 @@ footer nav a { padding-block: .4rem; }
 .pad { padding: 1.9%; border-radius: 3.6% / 5.1%; }
 .pad img { border-radius: 1.9% / 2.7%; }
 
+.window img { border-radius: 1.5% / 3.1%; box-shadow: 0 0 0 1px var(--line), 0 2.5rem 5rem -1rem var(--shade); }
+/* The car's screen, with the iPhone in front of it */
+.talk { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: end; width: 100%; max-width: 37rem; margin-inline: auto; }
+.talk .phone { grid-area: 1 / 1 / 2 / 6; z-index: 1; }
+.talk .car { grid-area: 1 / 4 / 2 / 13; margin-bottom: 14%; }
+.car { padding: 2.2%; border-radius: 1.4rem; background: linear-gradient(145deg, #4a4043, #1c1618 35%, #2b2326); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .16), 0 1.75rem 3.5rem -.75rem var(--shade); }
+.car img { border-radius: .9rem; }
+
 /* Sections */
 section { padding-block: clamp(3.5rem, 8vw, 6.75rem); }
 .band { background: var(--band); }
