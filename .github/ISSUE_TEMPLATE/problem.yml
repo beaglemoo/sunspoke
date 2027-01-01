@@ -1,0 +1,49 @@
+name: Report a problem
+description: Something in Sunspoke does not work as it should.
+title: "Problem: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can read this page.** Please do not include API keys, the contents of your chats, or other personal details. Check screenshots for them as well.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options: [iPhone, iPad, Mac]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: In Sunspoke, open Settings, then About.
+      placeholder: 1.0 (2)
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: iOS, iPadOS or macOS version
+      placeholder: iOS 27.3
+  - type: input
+    id: service
+    attributes:
+      label: Service and model
+      description: If it happened in a chat. Names only, never the key.
+      placeholder: OpenRouter, a model name
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send it
+      options:
+        - label: There are no API keys or private messages in this report.
+          required: true

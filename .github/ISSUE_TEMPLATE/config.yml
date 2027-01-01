@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Send feedback by email
+    url: https://sunspoke.dev/#contact
+    about: For anything you would rather not post in public, or if you have no GitHub account.
+  - name: Privacy policy
+    url: https://sunspoke.dev/privacy/
+    about: What Sunspoke stores, and who receives your messages.

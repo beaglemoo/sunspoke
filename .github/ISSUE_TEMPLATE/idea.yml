@@ -1,0 +1,24 @@
+name: Suggest an idea
+description: Something Sunspoke could do, or do better.
+title: "Idea: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can read this page.** Please do not include API keys, the contents of your chats, or other personal details.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+      description: The problem it would solve helps as much as the idea itself.
+    validations:
+      required: true
+  - type: checkboxes
+    id: device
+    attributes:
+      label: Where would you use it?
+      options:
+        - label: iPhone
+        - label: iPad
+        - label: Mac
